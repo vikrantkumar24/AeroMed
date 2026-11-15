@@ -1,0 +1,8 @@
+{
+  "name": "AeroMed Final",
+  "description": "AI-Powered Astronaut Health Monitoring \u0026 Earth Comparison Platform. Monitors longitudinal spaceflight trends against personal baselines and Earth reference cohorts without medical diagnosis claims.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
